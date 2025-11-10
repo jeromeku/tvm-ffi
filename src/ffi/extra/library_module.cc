@@ -22,7 +22,7 @@
  * \brief Library module implementation.
  */
 #include <tvm/ffi/cast.h>
-#include <tvm/ffi/extra/c_env_api.h>
+#include "tvm/ffi/extra/c_env_api.h"
 #include <tvm/ffi/extra/module.h>
 
 #include <utility>

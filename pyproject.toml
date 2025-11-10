@@ -123,11 +123,14 @@ editable.verbose = true
 
 # CMake configuration
 cmake.version = "CMakeLists.txt"
-cmake.build-type = "Release"
+cmake.build-type = "RelWithDebInfo"
 cmake.args = [
-  "-DTVM_FFI_ATTACH_DEBUG_SYMBOLS=ON",
+  # Use standard RelWithDebInfo flags (-O2 -g) for full debug info
+  "-DTVM_FFI_ATTACH_DEBUG_SYMBOLS=OFF",
   "-DTVM_FFI_BUILD_TESTS=OFF",
   "-DTVM_FFI_BUILD_PYTHON_MODULE=ON",
+  # Always emit compile_commands.json in the build dir
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
 ]
 
 # Logging

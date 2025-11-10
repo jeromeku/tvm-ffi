@@ -22,7 +22,7 @@
 # Step 1. Load `build/add_one_cuda.so`
 import tvm_ffi
 mod = tvm_ffi.load_module("build/add_one_cuda.so")
-
+print(mod.inspect_source())
 # Step 2. Run `mod.add_one_cuda` with PyTorch
 import torch
 x = torch.tensor([1, 2, 3, 4, 5], dtype=torch.float32, device="cuda")
